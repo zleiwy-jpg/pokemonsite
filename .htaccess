@@ -1,0 +1,23 @@
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Force www
+RewriteCond %{HTTP_HOST} !^www\. [NC]
+RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# index.php -> /
+RewriteCond %{THE_REQUEST} \s/index\.php[\s?] [NC]
+RewriteRule ^index\.php$ / [L,R=301]
+
+# Old SEO URLs -> profile.php
+RewriteRule ^profile/([^/]+)/[^/]+/?$ /profile.php?id=$1 [L,R=301]
+
+# profile.php with lang param -> clean profile URL
+RewriteCond %{THE_REQUEST} \s/profile\.php\?id=([^&\s]+)&lang= [NC]
+RewriteRule ^profile\.php$ /profile.php?id=%1? [L,R=301]
+
+# Serve dynamic sitemap when sitemap.xml is requested
+RewriteRule ^sitemap\.xml$ sitemap.php [L]
