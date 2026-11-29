@@ -1,9 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /admin/
-Disallow: /uploads/
 Disallow: /includes/
-Disallow: /assets/
+Disallow: /data/
 
-Sitemap: https://www.istanbulesscort.com/sitemap.xml
-Sitemap: https://www.istanbulesscort.com/sitemap.php
+Sitemap: https://zleiwy-jpg.github.io/pokemonsite/sitemap.xml
