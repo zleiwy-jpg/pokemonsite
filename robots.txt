@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /uploads/
+Disallow: /includes/
+Disallow: /assets/
+
+Sitemap: https://www.istanbulesscort.com/sitemap.xml
+Sitemap: https://www.istanbulesscort.com/sitemap.php
