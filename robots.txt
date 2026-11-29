@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /includes/
-Disallow: /data/
-
-Sitemap: https://zleiwy-jpg.github.io/pokemonsite/sitemap.xml
